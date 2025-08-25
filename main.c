@@ -1,6 +1,9 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+// CARRETO RAMIREZ CHRISTIAN DANIEL
+// CRUZ ROJAS DAVID
+
 /*
  * EJERCICIO:
  * Se quiere definir un programa que, dada una matriz cuadrada con valores enteros,
